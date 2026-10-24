@@ -5,18 +5,18 @@ edition = "2024"
 rust-version = "1.85"
 description = "Async client for the Garmin Connect Personal API: activities, sleep, HRV, Body Battery, stress, weight, and more."
 license = "MIT OR Apache-2.0"
+repository = "https://github.com/cameronpickham/garmin-rs"
+documentation = "https://docs.rs/garmin-rs"
 readme = "README.md"
 keywords = ["garmin", "garmin-connect", "fitness", "health", "api"]
 categories = ["api-bindings", "web-programming::http-client"]
 include = [
-    "/src",
-    "/examples",
-    "/README.md",
-    "/CHANGELOG.md",
-    "/LICENSE-APACHE",
-    "/LICENSE-MIT",
+    "README.md",
+    "Cargo.toml",
+    "LICENSE-APACHE",
+    "LICENSE-MIT",
+    "src/**/*.rs"
 ]
-
 [lib]
 name = "garmin_rs"
 
