@@ -1,0 +1,19 @@
+[
+  {
+    "date": "2024-03-15T07:30:00.0",
+    "calendarDate": "2024-03-15",
+    "weight": 1.5,
+    "bmi": 1.5,
+    "bodyFat": 1.5,
+    "bodyWater": 1.5,
+    "boneMass": 7,
+    "muscleMass": 7,
+    "physiqueRating": 7,
+    "visceralFat": 7,
+    "metabolicAge": 1.5,
+    "timestampGMT": "2024-03-15T07:30:00.0",
+    "weightDelta": 1.5,
+    "samplePk": 7,
+    "sourceType": "INDEX_SCALE"
+  }
+]

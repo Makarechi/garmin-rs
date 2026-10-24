@@ -1,0 +1,72 @@
+{
+  "userProfilePK": 7,
+  "calendarDate": "2024-03-15",
+  "startTimestampGMT": "2024-03-15T07:30:00.0",
+  "endTimestampGMT": "2024-03-15T07:30:00.0",
+  "startTimestampLocal": "2024-03-15T07:30:00.0",
+  "endTimestampLocal": "2024-03-15T07:30:00.0",
+  "sleepStartTimestampGMT": "2024-03-15T07:30:00.0",
+  "sleepEndTimestampGMT": "2024-03-15T07:30:00.0",
+  "sleepStartTimestampLocal": "2024-03-15T07:30:00.0",
+  "sleepEndTimestampLocal": "2024-03-15T07:30:00.0",
+  "tomorrowSleepStartTimestampGMT": "2024-03-15T07:30:00.0",
+  "tomorrowSleepEndTimestampGMT": "2024-03-15T07:30:00.0",
+  "tomorrowSleepStartTimestampLocal": "2024-03-15T07:30:00.0",
+  "tomorrowSleepEndTimestampLocal": "2024-03-15T07:30:00.0",
+  "averageSpO2": 1.5,
+  "lowestSpO2": 7,
+  "lastSevenDaysAvgSpO2": 1.5,
+  "latestSpO2": 7,
+  "latestSpO2TimestampGMT": "2024-03-15T07:30:00.0",
+  "latestSpO2TimestampLocal": "2024-03-15T07:30:00.0",
+  "avgSleepSpO2": 1.5,
+  "avgTomorrowSleepSpO2": 1.5,
+  "spO2SingleValuesDescriptorList": [
+    {
+      "spo2ValueDescriptorIndex": 7,
+      "spo2ValueDescriptorKey": "text"
+    }
+  ],
+  "spO2SingleValues": [
+    [
+      1710487800000,
+      42
+    ],
+    [
+      1710488700000,
+      null
+    ]
+  ],
+  "spO2HourlyAveragesDescriptorList": [
+    {
+      "spo2ValueDescIndex": 7,
+      "spo2ValueDescKey": "text"
+    }
+  ],
+  "spO2HourlyAverages": [
+    [
+      1710487800000,
+      42
+    ],
+    [
+      1710488700000,
+      null
+    ]
+  ],
+  "monitoringEnvironmentValuesDescriptorList": [
+    {
+      "monEnvValueDescIndex": 7,
+      "monEnvValueDescKey": "text"
+    }
+  ],
+  "monitoringEnvironmentValues": [
+    [
+      1710487800000,
+      42
+    ],
+    [
+      1710488700000,
+      null
+    ]
+  ]
+}

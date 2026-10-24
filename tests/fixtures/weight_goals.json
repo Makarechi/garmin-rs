@@ -1,0 +1,27 @@
+{
+  "userGoals": [
+    {
+      "userGoalCategory": "MY_AUTO",
+      "userGoalType": "WEIGHT_GRAMS",
+      "startDate": "2024-03-15",
+      "endDate": "2024-03-15",
+      "goalName": "text",
+      "goalValue": 1.5,
+      "updateDate": "2024-03-15",
+      "createDate": "2024-03-15T07:30:00.0",
+      "trackingPeriodType": "SEVEN_DAYS"
+    }
+  ],
+  "userGoalRanges": [
+    {
+      "userGoalCategory": "MY_AUTO",
+      "userGoalType": "WEIGHT_GRAMS",
+      "startDate": "2024-03-15",
+      "endDate": "2024-03-15",
+      "lowWeightGoalInGrams": 1.5,
+      "highWeightGoalInGrams": 1.5,
+      "weekNum": 7,
+      "trackingPeriodType": "SEVEN_DAYS"
+    }
+  ]
+}

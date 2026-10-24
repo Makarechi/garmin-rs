@@ -1,0 +1,40 @@
+{
+  "userProfilePK": 7,
+  "calendarDate": "2024-03-15",
+  "startTimestampGMT": "2024-03-15T07:30:00.0",
+  "endTimestampGMT": "2024-03-15T07:30:00.0",
+  "startTimestampLocal": "2024-03-15T07:30:00.0",
+  "endTimestampLocal": "2024-03-15T07:30:00.0",
+  "maxHeartRate": 7,
+  "minHeartRate": 7,
+  "restingHeartRate": 7,
+  "lastSevenDaysAvgRestingHeartRate": 7,
+  "abnormalHrThresholdValue": 7,
+  "lowAbnormalHrThresholdValue": 7,
+  "abnormalHRValuesArray": [
+    [
+      1710487800000,
+      42
+    ],
+    [
+      1710488700000,
+      null
+    ]
+  ],
+  "heartRateValueDescriptors": [
+    {
+      "index": 7,
+      "key": "text"
+    }
+  ],
+  "heartRateValues": [
+    [
+      1710487800000,
+      42
+    ],
+    [
+      1710488700000,
+      null
+    ]
+  ]
+}

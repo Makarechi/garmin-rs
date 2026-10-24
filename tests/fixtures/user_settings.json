@@ -1,0 +1,64 @@
+{
+  "displayName": "text",
+  "preferredLocale": "en, fr, it",
+  "measurementSystem": "metric, statute_us, statute_uk",
+  "firstDayOfWeek": {
+    "dayId": 7,
+    "dayName": "monday, tuesday, wednesday, thursday, friday, saturday, sunday",
+    "sortOrder": 7,
+    "isPossibleFirstDay": true
+  },
+  "numberFormat": "decimal_period, decimal_comma",
+  "timeFormat": {
+    "formatId": 7,
+    "formatKey": "text",
+    "minFraction": 7,
+    "maxFraction": 7,
+    "groupingUsed": true,
+    "displayFormat": "text"
+  },
+  "dateFormat": {
+    "formatId": 7,
+    "formatKey": "text",
+    "minFraction": 7,
+    "maxFraction": 7,
+    "groupingUsed": true,
+    "displayFormat": "text"
+  },
+  "powerFormat": {
+    "formatId": 7,
+    "formatKey": "text",
+    "minFraction": 7,
+    "maxFraction": 7,
+    "groupingUsed": true,
+    "displayFormat": "text"
+  },
+  "heartRateFormat": {
+    "formatId": 7,
+    "formatKey": "text",
+    "minFraction": 7,
+    "maxFraction": 7,
+    "groupingUsed": true,
+    "displayFormat": "text"
+  },
+  "timeZone": "gmt, America/Chicago, Atlantic/South_Georgia",
+  "hydrationMeasurementUnit": "cup, milliliter",
+  "hydrationContainers": [
+    {
+      "name": "text",
+      "volume": 7,
+      "unit": "text"
+    }
+  ],
+  "glucoseMeasurementUnit": "millimolesPerLitre, milligramsPerDecilitre",
+  "golfDistanceUnit": "metric, statute_us, statute_uk",
+  "golfElevationUnit": "text",
+  "golfSpeedUnit": "text",
+  "wheelchairModeEnabled": true,
+  "availableTrainingDays": [
+    "MONDAY"
+  ],
+  "preferredLongTrainingDays": [
+    "MONDAY"
+  ]
+}

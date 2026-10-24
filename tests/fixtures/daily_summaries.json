@@ -1,0 +1,138 @@
+{
+  "data": [
+    {
+      "uuid": "3f1c1f4e-2b7a-4d43-9a39-6f0a3c7e5b21",
+      "userProfilePk": 7,
+      "calendarDate": "2024-03-15",
+      "source": "garmin",
+      "includesWellnessData": true,
+      "includesActivityData": true,
+      "wellnessChronology": {
+        "startTimestampGmt": "2024-03-15T07:30:00.0",
+        "startTimestampLocal": "2024-03-15T07:30:00.0",
+        "endTimestampGmt": "2024-03-15T07:30:00.0",
+        "endTimestampLocal": "2024-03-15T07:30:00.0",
+        "totalDurationInMillis": 7
+      },
+      "movement": {
+        "steps": {
+          "goal": 7,
+          "value": 7,
+          "distanceInMeters": 1.5
+        },
+        "pushes": {
+          "goal": 7,
+          "value": 7,
+          "distanceInMeters": 1.5
+        },
+        "floorsAscended": {
+          "goal": 7,
+          "value": 7,
+          "distanceInMeters": 1.5
+        },
+        "floorsDescended": {
+          "goal": 7,
+          "value": 7,
+          "distanceInMeters": 1.5
+        }
+      },
+      "calories": {
+        "burnedResting": 7,
+        "burnedActive": 7,
+        "burnedTotal": 7,
+        "consumedGoal": 7,
+        "consumedValue": 7,
+        "consumedRemaining": 7
+      },
+      "heartRate": {
+        "minValue": 7,
+        "maxValue": 7,
+        "restingValue": 7,
+        "alertCount": 7
+      },
+      "intensityMinutes": {
+        "goal": 7,
+        "moderate": 7,
+        "vigorous": 7
+      },
+      "stress": {
+        "avgLevel": 7,
+        "maxLevel": 7,
+        "restProportion": 1.5,
+        "activityProportion": 1.5,
+        "uncategorizedProportion": 1.5,
+        "lowStressProportion": 1.5,
+        "mediumStressProportion": 1.5,
+        "highStressProportion": 1.5,
+        "qualifier": "calm",
+        "totalDurationInMillis": 7,
+        "restDurationInMillis": 7,
+        "activityDurationInMillis": 7,
+        "uncategorizedDurationInMillis": 7,
+        "lowStressDurationInMillis": 7,
+        "mediumStressDurationInMillis": 7,
+        "highStressDurationInMillis": 7
+      },
+      "bodyBattery": {
+        "minValue": 7,
+        "maxValue": 7,
+        "chargedValue": 7,
+        "drainedValue": 7,
+        "latestValue": 7,
+        "endOfDayValue": 7,
+        "featureVersion": "2.0",
+        "dynamicFeedbackEvent": {
+          "eventTimestampGmt": "2024-03-15T07:30:00.0",
+          "bodyBatteryLevel": "text",
+          "feedbackShortType": "text",
+          "feedbackLongType": "text"
+        },
+        "endOfDayDynamicFeedbackEvent": {
+          "eventTimestampGmt": "2024-03-15T07:30:00.0",
+          "bodyBatteryLevel": "text",
+          "feedbackShortType": "text",
+          "feedbackLongType": "text"
+        },
+        "activityEvents": [
+          {
+            "eventType": "text",
+            "eventStartTimeGmt": "2024-03-15T07:30:00.0",
+            "eventStartTimeLocal": "2024-03-15T07:30:00.0",
+            "bodyBatteryImpact": 7,
+            "feedbackType": "text",
+            "shortFeedback": "text",
+            "deviceId": 7,
+            "activityName": "text",
+            "activityType": "text",
+            "activityId": 7,
+            "durationInMillis": 7
+          }
+        ]
+      },
+      "hydration": {
+        "goalInMl": 7,
+        "goalInFractionalMl": 1.5,
+        "consumedInFractionalMl": 1.5
+      },
+      "respiration": {
+        "avgValue": 7,
+        "maxValue": 7,
+        "minValue": 7,
+        "latestValue": 7,
+        "latestTimestampGmt": "2024-03-15T07:30:00.0",
+        "algorithmVersion": 7
+      },
+      "pulseOx": {
+        "avgValue": 7,
+        "minValue": 7,
+        "latestValue": 7,
+        "latestTimestampGmt": "2024-03-15T07:30:00.0",
+        "latestTimestampLocal": "2024-03-15T07:30:00.0",
+        "avgAltitudeInMeters": 1.5
+      },
+      "jetLag": {
+        "tripName": "text"
+      }
+    }
+  ]
+}

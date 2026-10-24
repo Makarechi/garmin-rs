@@ -1,0 +1,50 @@
+[
+  {
+    "date": "2024-03-15",
+    "charged": 7,
+    "drained": 7,
+    "startTimestampGMT": "2024-03-15T07:30:00.0",
+    "endTimestampGMT": "2024-03-15T07:30:00.0",
+    "startTimestampLocal": "2024-03-15T07:30:00.0",
+    "endTimestampLocal": "2024-03-15T07:30:00.0",
+    "bodyBatteryValuesArray": [
+      [
+        1710487800000,
+        42
+      ],
+      [
+        1710488700000,
+        null
+      ]
+    ],
+    "bodyBatteryValueDescriptorDTOList": [
+      {
+        "bodyBatteryValueDescriptorIndex": 7,
+        "bodyBatteryValueDescriptorKey": "text"
+      }
+    ],
+    "bodyBatteryDynamicFeedbackEvent": {
+      "eventTimestampGmt": "2024-03-15T07:30:00.0",
+      "bodyBatteryLevel": "text",
+      "feedbackShortType": "text",
+      "feedbackLongType": "text"
+    },
+    "bodyBatteryActivityEvent": [
+      {
+        "eventType": "text",
+        "eventStartTimeGmt": "2024-03-15T07:30:00.0",
+        "timezoneOffset": 7,
+        "durationInMilliseconds": 7,
+        "bodyBatteryImpact": 7,
+        "feedbackType": "text",
+        "shortFeedback": "text"
+      }
+    ],
+    "endOfDayBodyBatteryDynamicFeedbackEvent": {
+      "eventTimestampGmt": "2024-03-15T07:30:00.0",
+      "bodyBatteryLevel": "text",
+      "feedbackShortType": "text",
+      "feedbackLongType": "text"
+    }
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "calendarDate": "2024-03-15",
+    "values": {
+      "exampleKey": 1.5,
+      "nullKey": null
+    }
+  }
+]

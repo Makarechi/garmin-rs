@@ -1,0 +1,11 @@
+[
+  {
+    "userId": 7,
+    "calendarDate": "2024-03-15",
+    "valueInML": 1.5,
+    "goalInML": 1.5,
+    "lastEntryTimestampLocal": "2024-03-15T07:30:00.0",
+    "sweatLossInML": 1.5,
+    "activityIntakeInML": 1.5
+  }
+]

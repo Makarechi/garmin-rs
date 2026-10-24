@@ -1,0 +1,20 @@
+{
+  "userProfilePk": 7,
+  "hrvSummaries": [
+    {
+      "calendarDate": "2024-03-15",
+      "weeklyAvg": 7,
+      "lastNightAvg": 7,
+      "lastNight5MinHigh": 7,
+      "baseline": {
+        "lowUpper": 7,
+        "balancedLow": 7,
+        "balancedUpper": 7,
+        "markerValue": 1.5
+      },
+      "status": "NONE",
+      "feedbackPhrase": "NONE",
+      "createTimeStamp": "2024-03-15T07:30:00.0"
+    }
+  ]
+}

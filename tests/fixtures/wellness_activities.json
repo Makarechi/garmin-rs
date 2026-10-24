@@ -1,0 +1,37 @@
+[
+  {
+    "userProfilePk": 7,
+    "activityUuid": "3f1c1f4e-2b7a-4d43-9a39-6f0a3c7e5b21",
+    "calendarDate": "2024-03-15",
+    "rulePK": 7,
+    "activityName": "text",
+    "notes": "text",
+    "wellnessActivityType": "UNKNOWN",
+    "startTimestampGMT": "2024-03-15T07:30:00.0",
+    "endTimestampGMT": "2024-03-15T07:30:00.0",
+    "startTimestampLocal": "2024-03-15T07:30:00.0",
+    "endTimestampLocal": "2024-03-15T07:30:00.0",
+    "summaryTypeDataList": [
+      {
+        "summaryType": "HEART_RATE",
+        "minValue": 1.5,
+        "maxValue": 1.5,
+        "avgValue": 1.5
+      }
+    ],
+    "timeInZoneList": [
+      {
+        "zoneNumber": 7,
+        "millisInZone": 7,
+        "zoneLowBoundary": 7
+      }
+    ],
+    "deviceMetaData": {
+      "deviceId": 7,
+      "deviceTypeId": 7,
+      "deviceVersionId": 7,
+      "deviceVersion": "text",
+      "deviceName": "text"
+    }
+  }
+]

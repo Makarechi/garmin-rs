@@ -1,0 +1,24 @@
+{
+  "chronologicalAge": 7,
+  "fitnessAge": 1.5,
+  "achievableFitnessAge": 1.5,
+  "previousFitnessAge": 1.5,
+  "components": {
+    "exampleKey": {
+      "value": 1.5,
+      "targetValue": 1.5,
+      "improvementValue": 1.5,
+      "potentialAge": 1.5,
+      "priority": 1.5,
+      "stale": true,
+      "staleInputs": [
+        "text"
+      ],
+      "lastMeasurementDate": "2024-03-15",
+      "numOfWeeksForIm": 7
+    },
+    "nullKey": null
+  },
+  "lastUpdated": "2024-03-15T07:30:00.0",
+  "invalidReason": "USER_EMPTY_AGE"
+}

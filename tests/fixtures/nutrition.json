@@ -1,0 +1,173 @@
+{
+  "dailyNutritionContent": {
+    "calories": 7,
+    "caloriesPercentage": 1.5,
+    "carbs": 1.5,
+    "protein": 1.5,
+    "fat": 1.5
+  },
+  "dailyNutritionGoals": {
+    "adjustedCalories": 7,
+    "adjustedCarbs": 1.5,
+    "adjustedFat": 1.5,
+    "adjustedProtein": 1.5,
+    "calories": 7,
+    "carbs": 1.5,
+    "fat": 1.5,
+    "protein": 1.5
+  },
+  "dayEndTime": "07:30:00",
+  "dayStartTime": "07:30:00",
+  "loggedFoodsWithServingSizes": [
+    {
+      "foodImages": [
+        {
+          "imageType": "0",
+          "imageUrl": "https://www.foodimagedb.com/food-images/uuid_1024x1024.png"
+        }
+      ],
+      "foodMetaData": {
+        "brandName": "Nestle",
+        "customFoodType": "FOOD",
+        "foodId": "5642356",
+        "foodImageUrl": " https://www.foodimage.com/test.png",
+        "foodName": "Toast with Eggs",
+        "foodType": "GENERIC",
+        "imageUuid": "123e4567-e89b-12d3-a456-426614174000",
+        "languageCode": "EN",
+        "regionCode": "US",
+        "source": "GARMIN"
+      },
+      "isFavorite": true,
+      "nutritionContents": [
+        {
+          "addedSugars": 1.5,
+          "calcium": 1.5,
+          "calories": 7,
+          "carbs": 1.5,
+          "cholesterol": 1.5,
+          "fat": 1.5,
+          "fiber": 1.5,
+          "iron": 1.5,
+          "monounsaturatedFat": 1.5,
+          "numberOfUnits": 1.5,
+          "polyunsaturatedFat": 1.5,
+          "potassium": 1.5,
+          "protein": 1.5,
+          "saturatedFat": 1.5,
+          "servingId": "34534",
+          "servingUnit": "piece or g or cup",
+          "sodium": 1.5,
+          "sugar": 1.5,
+          "transFat": 1.5,
+          "unitHasServing": true,
+          "vitaminA": 1.5,
+          "vitaminC": 1.5,
+          "vitaminD": 1.5
+        }
+      ]
+    }
+  ],
+  "mealDate": "2024-03-15",
+  "mealDetails": [
+    {
+      "loggedFoods": [
+        {
+          "customMealId": 7,
+          "foodImages": [
+            {
+              "imageType": "0",
+              "imageUrl": "https://www.foodimagedb.com/food-images/uuid_1024x1024.png"
+            }
+          ],
+          "foodInactive": true,
+          "foodMetaData": {
+            "brandName": "Nestle",
+            "customFoodType": "FOOD",
+            "foodId": "5642356",
+            "foodImageUrl": " https://www.foodimage.com/test.png",
+            "foodName": "Toast with Eggs",
+            "foodType": "GENERIC",
+            "imageUuid": "123e4567-e89b-12d3-a456-426614174000",
+            "languageCode": "EN",
+            "regionCode": "US",
+            "source": "GARMIN"
+          },
+          "id": "12e1d7c0-f79f-458a-91ba-dec2dd35ede1",
+          "isFavorite": true,
+          "logCategory": "REGULAR_LOG",
+          "logId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+          "logSource": "GCM or GCW or DEVICE",
+          "logTimestamp": "2024-03-15T07:30:00.0",
+          "mealDateTimeWithOffset": "2024-03-15T07:30:00-07:00",
+          "mealId": 7,
+          "mealTime": "07:30:00",
+          "nutritionContent": {
+            "addedSugars": 1.5,
+            "calcium": 1.5,
+            "calories": 7,
+            "carbs": 1.5,
+            "cholesterol": 1.5,
+            "fat": 1.5,
+            "fiber": 1.5,
+            "iron": 1.5,
+            "monounsaturatedFat": 1.5,
+            "numberOfUnits": 1.5,
+            "polyunsaturatedFat": 1.5,
+            "potassium": 1.5,
+            "protein": 1.5,
+            "saturatedFat": 1.5,
+            "servingId": "34534",
+            "servingUnit": "piece or g or cup",
+            "sodium": 1.5,
+            "sugar": 1.5,
+            "transFat": 1.5,
+            "unitHasServing": true,
+            "vitaminA": 1.5,
+            "vitaminC": 1.5,
+            "vitaminD": 1.5
+          },
+          "servingQty": 1.5,
+          "type": "FOOD"
+        }
+      ],
+      "meal": {
+        "defaultMealName": "BREAKFAST",
+        "displayOrder": 7,
+        "endTime": "07:30:00",
+        "goals": {
+          "adjustedCalories": 7,
+          "adjustedCarbs": 1.5,
+          "adjustedFat": 1.5,
+          "adjustedProtein": 1.5,
+          "calories": 7,
+          "carbs": 1.5,
+          "fat": 1.5,
+          "protein": 1.5
+        },
+        "mealId": 7,
+        "mealIndex": 7,
+        "mealName": "Lunch",
+        "startTime": "07:30:00",
+        "translated": true
+      },
+      "mealNutritionContent": {
+        "calories": 7,
+        "caloriesPercentage": 1.5,
+        "carbs": 1.5,
+        "protein": 1.5,
+        "fat": 1.5
+      },
+      "mealNutritionGoals": {
+        "adjustedCalories": 7,
+        "adjustedCarbs": 1.5,
+        "adjustedFat": 1.5,
+        "adjustedProtein": 1.5,
+        "calories": 7,
+        "carbs": 1.5,
+        "fat": 1.5,
+        "protein": 1.5
+      }
+    }
+  ]
+}

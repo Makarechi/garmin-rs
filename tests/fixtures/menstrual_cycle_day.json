@@ -1,0 +1,84 @@
+{
+  "dayLog": {
+    "babyMovements": [
+      {
+        "count": 7,
+        "duration": 7,
+        "movementType": "text",
+        "startTimestamp": "2024-03-15T07:30:00.0"
+      }
+    ],
+    "calendarDate": "2024-03-15",
+    "discharge": [
+      "text"
+    ],
+    "flow": "text",
+    "hasBabyMovement": true,
+    "hasGlucoseLog": true,
+    "moods": [
+      "text"
+    ],
+    "notes": "text",
+    "ovulationDay": true,
+    "reportTimestamp": "2024-03-15T07:30:00.0",
+    "sexDrive": "text",
+    "sexualActivity": "text",
+    "symptoms": [
+      "text"
+    ],
+    "userProfilePk": 7
+  },
+  "daySummary": {
+    "analysis": {
+      "cycleTypeAnalysis": {
+        "cycleLengthDeviationDays": 7,
+        "cycleStartDate": "2024-03-15",
+        "cycleType": "text",
+        "cycleVariability": 7,
+        "cycleVariabilityClassifier": "text",
+        "follicularLengthDeviationDays": 7,
+        "hasAmenorrhea": true,
+        "isAtypical": true,
+        "lutealLengthDeviationDays": 7,
+        "medianCycleLength": 7,
+        "medianCycleLengthClassifier": "text",
+        "periodLengthDeviationDays": 7,
+        "prolongedPeriods": 7,
+        "prolongedPeriodsClassifier": "text"
+      },
+      "perimenopauseDetected": true
+    },
+    "currentPhase": 7,
+    "cycleType": "text",
+    "dayInCycle": 7,
+    "daysUntilNextPhase": 7,
+    "deliveryDate": "2024-03-15",
+    "dueDate": "2024-03-15",
+    "educationContentMod": 7,
+    "endDate": "2024-03-15",
+    "feedbackPhrase": "text",
+    "fertileWindowStart": 7,
+    "isSkinTempMct": true,
+    "lengthOfCurrentPhase": 7,
+    "lengthOfFertileWindow": 7,
+    "lutealPhaseStart": 7,
+    "numberOfWeek": 7,
+    "overlapCycleList": [
+      {
+        "periodLength": 7,
+        "startDate": "2024-03-15"
+      }
+    ],
+    "periodLength": 7,
+    "predictedCycle": true,
+    "predictedCycleLength": 7,
+    "predictedOvulationDate": "2024-03-15",
+    "pregnancyCycle": true,
+    "startDate": "2024-03-15"
+  },
+  "weightGoals": {
+    "highWeightGoalInGrams": 1.5,
+    "lowWeightGoalInGrams": 1.5,
+    "weekNum": 7
+  }
+}
